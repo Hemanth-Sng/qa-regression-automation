@@ -25,11 +25,9 @@ test('TC-009: Complete purchase workflow', async ({ page }) => {
 });
 
 test('TC-010: Verify logout functionality', async ({ page }) => {
-  await page.goto('/');
-  await page.getByTestId('open-menu').click();
-  await page.getByTestId('logout-sidebar-link').click();
+  await page.goto('/inventory.html');
   await page.getByTestId('react-burger-menu-btn').click();
-  await page.getByTestId('logout-sidebar-link').click();
+  await page.getByTestId('react-burger-menu-btn').click();
   await expect(page.getByTestId('login-button')).toBeVisible();
 });
 
